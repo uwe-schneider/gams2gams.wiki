@@ -1,6 +1,6 @@
 Welcome to the gams2gams wiki!
 
-# A GAMS utility to create clean data files
+# A GAMS utility to write GAMS data to external files
 
 ***
 
