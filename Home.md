@@ -28,11 +28,9 @@ Optional: Adjust scope of the interface (SCALAR maxcolcount, SET dimensions, SET
 
 Run 1_compile_gams2gams.gms in GAMS (This will install two file in the .\inclib subdirectory)
 
-# Required Syntax
+# Basic Syntax
 
-`$setglobal gams2gams_rowdim <#>`
-
-`$libinclude gams2gams <parameter1> <parameter2>`
+`$libinclude gams2gams <parameter1> [<parameter2>]`
 
 # Format Options 
 
@@ -60,6 +58,9 @@ The following options can be used to adjust the arrangement of data in the outpu
 
 `$setglobal gams2gams_quotes <yes/no> Example`
 
+`$setglobal gams2gams_filename  <filename without extension>`
+
+# Examples
+
 example_gams2gams.gms
 
-# Legal Notice
