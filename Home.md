@@ -5,15 +5,20 @@ Welcome to the gams2gams wiki!
 ***
 
 
-# Purpose
+# Description
 
-To write GAMS data to an external file in text format
+GAMS2GAMS is GAMS utility which facilitates writing of GAMS data to an external ascii file. This can be useful to produce a clean input data file after many calculations with original data from different sources.
 
-# Minimum installation (no compilation)
+
+# Installation 
+
+There are two alternative installation options. The minimum installation is easier and quicker. The installation through a compilation file allows you to change some options. 
+
+## A) Minimum installation (no compilation)
 
 Download gams2gams.gms file and place in .\inclib sub-directory of GAMS system directory
 
-# Installation with compilation
+## B) Installation with compilation
 
 Download compilation file (1_compile_gams2gams.gms)
 
