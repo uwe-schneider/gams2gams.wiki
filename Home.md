@@ -16,11 +16,11 @@ There are two alternative installation options. The minimum installation is easi
 
 ## A) Minimum installation (no compilation)
 
-Download gams2gams.gms file and place in .\inclib sub-directory of GAMS system directory
+Download [gams2gams.gms](https://raw.githubusercontent.com/uwe-schneider/gams2gams/master/gams2gams.gms) file and place in .\inclib sub-directory of GAMS system directory
 
 ## B) Installation with compilation
 
-Download compilation file (1_compile_gams2gams.gms)
+Download compilation file ([1_compile_gams2gams.gms](https://github.com/uwe-schneider/gams2gams/raw/master/1_compile_gams2gams.gms))
 
 Open 1_compile_gams2gams.gms in editor
 
@@ -62,5 +62,5 @@ The following options can be used to adjust the arrangement of data in the outpu
 
 # Examples
 
-example_gams2gams.gms
+[example_gams2gams.gms](https://raw.githubusercontent.com/uwe-schneider/gams2gams/master/example_gams2gams.gms)
 
