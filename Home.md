@@ -1,6 +1,6 @@
 Welcome to the gams2gams wiki!
 
-# A GAMS utility to write GAMS data to external files
+# GAMS to GAMS 
 
 * [Description](https://github.com/uwe-schneider/gams2gams/wiki#description)
 * [Installation](https://github.com/uwe-schneider/gams2gams/wiki#installation)
