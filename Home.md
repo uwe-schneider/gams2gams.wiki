@@ -46,7 +46,11 @@ Run 1_compile_gams2gams.gms in GAMS (This will install two file in the .\inclib 
 
 # Format Options 
 
-The following options can be used to adjust the arrangement of data in the output file. The first set of options affects the text formatting via put statements: nd = number of decimals shown, nw/lw/tw = numerical/label/text field length, nj/lj/tj = numerical/label/text field justification (1=right, 2=left, 3=center)
+This option defines how many dimensions are put in rows. For example, if the parameters has 5 indexes, a value of 3 would produce a table format with the first three indexes as row dimensions and the next 2 indexes as column dimension. The default value is equal to the number of indexes and produces a list format. If the value is larger than the number of indexes, the list format is used as well. 
+
+`$setglobal gams2gams_rowdim  <#>` 
+
+The following options can be used to adjust the format of fields in the output file: nd = number of decimals shown, nw/lw/tw = numerical/label/text field length, nj/lj/tj = numerical/label/text field justification (1=right, 2=left, 3=center). 
 
 `$setglobal gams2gams_nd <#>`
 
@@ -62,15 +66,20 @@ The following options can be used to adjust the arrangement of data in the outpu
 
 `$setglobal gams2gams_tj <#>`
 
-The next set of options are useful to shift columns further to right
+The following option defines a user specified value for the first column field
 
 `$setglobal gams2gams_startcolumlabel <#>`
 
+The next options has a default of 12 and should be used in rare cases. This option specifies how many characters are used for each column label and column value. The option has been created for situations where field lengths have to be large in order to accommodate long row labels but columns could be much smaller.
+
 `$setglobal gams2gams_advancecolumlabel <#> `
+
+The next option moves only the column headers to the right as many spaces as specified
 
 `$setglobal gams2gams_movecollabeltoright <#>`
 
 The next option puts single quotes around all set labels
+
 `$setglobal gams2gams_quotes <yes/no>`
 
 The next option supplies an output file name and switches of automatic naming of the output file
