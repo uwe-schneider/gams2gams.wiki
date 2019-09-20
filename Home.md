@@ -46,7 +46,7 @@ Run 1_compile_gams2gams.gms in GAMS (This will install two file in the .\inclib 
 
 # Format Options 
 
-The following options can be used to adjust the arrangement of data in the output file.
+The following options can be used to adjust the arrangement of data in the output file. The first set of options affects the text formatting via put statements: nd = number of decimals shown, nw/lw/tw = numerical/label/text field length, nj/lj/tj = numerical/label/text field justification (1=right, 2=left, 3=center)
 
 `$setglobal gams2gams_nd <#>`
 
@@ -62,14 +62,18 @@ The following options can be used to adjust the arrangement of data in the outpu
 
 `$setglobal gams2gams_tj <#>`
 
+The next set of options are useful to shift columns further to right
+
 `$setglobal gams2gams_startcolumlabel <#>`
 
 `$setglobal gams2gams_advancecolumlabel <#> `
 
 `$setglobal gams2gams_movecollabeltoright <#>`
 
-`$setglobal gams2gams_quotes <yes/no> Example`
+The next option puts single quotes around all set labels
+`$setglobal gams2gams_quotes <yes/no>`
 
+The next option supplies an output file name and switches of automatic naming of the output file
 `$setglobal gams2gams_filename  <filename without extension>`
 
 # Examples
