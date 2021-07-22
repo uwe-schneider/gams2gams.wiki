@@ -66,6 +66,8 @@ The following options can be used to adjust the format of fields in the output f
 
 `$setglobal gams2gams_tj <#>`
 
+`$setglobal gams2gams_tf <#>` Note: .tf=4 produces quotes  
+
 The startcolumlabel option defines a user specified value for the first column field
 
 `$setglobal gams2gams_startcolumlabel <#>`
@@ -82,7 +84,7 @@ The quotes option puts single quotes around all set labels
 
 `$setglobal gams2gams_quotes <yes/no>`
 
-The filename option supplies an output file name and switches of automatic naming of the output file
+The filename option supplies an output file name and switches of automatic naming of the output file. With a custom filename, all symbols of an individual gams2gams invocation will be appended to the same file. You can also include directories, e.g.: `.\mydata\datafile`   
 
 `$setglobal gams2gams_filename  <filename without extension>`
 
