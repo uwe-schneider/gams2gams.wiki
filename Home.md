@@ -36,7 +36,7 @@ Download compilation file ([1_compile_gams2gams.gms](https://github.com/uwe-schn
 
 Open 1_compile_gams2gams.gms in editor
 
-Optional: Adjust scope of the interface (SCALAR maxcolcount, SET dimensions, SET arguments) - If you use higher values, the interface will be slower
+Optional: Adjust scope of the interface (SCALAR maxcolcount, SCALAR listingexit, SET dimensions, SET arguments) - If you use higher values, the interface will be slower
 
 Run 1_compile_gams2gams.gms in GAMS (This will install two file in the .\inclib subdirectory)
 
