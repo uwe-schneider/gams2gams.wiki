@@ -84,9 +84,13 @@ The quotes option puts single quotes around all set labels
 
 `$setglobal gams2gams_quotes <yes/no>`
 
-The filename option supplies an output file name and switches of automatic naming of the output file. With a custom filename, all symbols of an individual gams2gams invocation will be appended to the same file. You can also include directories, e.g.: `.\mydata\datafile`   
+The filename option supplies an output file name and switches of automatic naming of the output file. 
 
 `$setglobal gams2gams_filename  <filename without extension>`
+
+With a custom filename, all symbols of an individual gams2gams invocation will be appended to the same file. You can also include directories, e.g.: 
+
+`$setglobal gams2gams_filename  .\mydata\datafile`   
 
 # Examples
 
